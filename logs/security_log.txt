@@ -1,0 +1,6 @@
+[2026-02-25 15:55:51] [ALERT] File deleted: monitor_folder\hiii
+[2026-02-25 15:55:57] [ALERT] File created: monitor_folder\New Text Document.txt
+[2026-02-25 16:22:04] [ALERT] File created: monitor_folder\New Text Document.txt
+[2026-02-25 16:22:32] [ALERT] File created: monitor_folder\New Text Document.txt
+[2026-02-25 16:37:35] [ALERT] File deleted: monitor_folder\hello.txt
+[2026-02-25 16:37:35] [ALERT] File deleted: monitor_folder\hi.txt
